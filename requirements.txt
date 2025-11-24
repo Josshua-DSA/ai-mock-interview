@@ -1,0 +1,9 @@
+streamlit
+PyPDF2
+nltk
+scikit-learn
+numpy
+pandas
+# TAMBAH INI untuk Speech to Text:
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13  # Untuk microphone access
